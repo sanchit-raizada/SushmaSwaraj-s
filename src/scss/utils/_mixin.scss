@@ -1,0 +1,14 @@
+// _mixins.scss
+@use '../tokens/custom_variables' as *;
+
+@mixin responsive($breakpoint) {
+  $size: map-get($breakpoints, $breakpoint);
+
+  @if $size != null {
+    @media (max-width: $size) {
+      @content;
+    }
+  } @else {
+    @warn 'Breakpoint "#{$breakpoint}" not found in $breakpoints map.';
+  }
+}

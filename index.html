@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sushma Swaraj Institute</title>
+  <script type="module" defer src="./src/main.js"></script>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Fixed Header -->
+  <header id="header">
+
+  <!-- Primary Navigation -->
+  <div class="primary-nav">
+    <nav>
+      <!-- Logo and Social -->
+      <div class="">
+        <img src="https://ssifs.mea.gov.in/public/assets/images/logo0013.gif" alt="sushma swaraj institute logo"
+          class="h-full image_logo">
+      </div>
+
+      <!-- Utility Controls -->
+      <div id="social_media">
+        <div id="social_icons">
+          <a href="#" aria-label="Facebook" class="text-gray-600 hover:text-blue-600">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" aria-label="Twitter" class="text-gray-600 hover:text-blue-400">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+          <a href="#" aria-label="Instagram" class="text-gray-600 hover:text-pink-600">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="YouTube" class="text-gray-600 hover:text-red-600">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+
+
+        <!-- Social Media Toggle - Mobile (Visible only on small screens) -->
+        <div id="social_media_mobile">
+          <!-- Toggle Button -->
+          <button id="social-toggle" class="text-gray-600 hover:text-blue-600 p-2">
+            <i class="fa-solid fa-share-nodes text-xl"></i>
+          </button>
+
+
+          <!-- Social Media Dropdown - Hidden by default -->
+          <div id="social-dropdown" class="hidden">
+            <div class="flex space-x-4">
+              <a href="#" aria-label="Facebook" class="text-gray-600 hover:text-blue-600 text-xl">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="#" aria-label="Twitter" class="text-gray-600 hover:text-blue-400 text-xl">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a href="#" aria-label="Instagram" class="text-gray-600 hover:text-pink-600 text-xl">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="YouTube" class="text-gray-600 hover:text-red-600 text-xl">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <button class="searchButton text-gray-600 hover:text-blue-600 text-2xl border rounded-full p-2">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div class="hidden lg:flex  items-center space-x-2">
+          <button id="increase" class="text-sm text-gray-600 hover:text-blue-600">A<sup>+</sup></button>
+          <button id="decrease" class="text-sm text-gray-600 hover:text-blue-600">A<sup>-</sup></button>
+        </div>
+
+        <select
+          class="hidden lg:block text-sm py-1 px-2 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-blue-400">
+          <option selected disabled>Language</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+
+
+
+  <!-- Secondary Navigation -->
+  <nav class="secondary-nav bg-blue-900  text-white transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center h-14">
+        <!-- Desktop Menu -->
+        <ul id="nav-items" class="hidden xl:flex space-x-6 font-medium"></ul>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="xl:hidden text-2xl text-white">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-blue-800"></div>
+  </nav>
+  </header>
+
+
+
+  <!-- <nav class="bg-white border-gray-200 dark:bg-gray-900 dark:border-gray-700"> -->
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="https://flowbite.com/docs/images/logo.svg" class="h-8" alt="Flowbite Logo" />
+        <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Flowbite</span>
+      </a>
+      <button data-collapse-toggle="navbar-multi-level" type="button"
+        class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+        aria-controls="navbar-multi-level" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M1 1h15M1 7h15M1 13h15" />
+        </svg>
+      </button>
+      <div class="hidden w-full md:block md:w-auto" id="navbar-multi-level">
+        <ul
+          class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+          <li>
+            <a href="#"
+              class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500 dark:bg-blue-600 md:dark:bg-transparent"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <button id="dropdownNavbarLink" data-dropdown-toggle="dropdownNavbar"
+              class="flex items-center justify-between w-full py-2 px-3 text-gray-900 hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 md:w-auto dark:text-white md:dark:hover:text-blue-500 dark:focus:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent">Dropdown
+              <svg class="w-2.5 h-2.5 ms-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 1 4 4 4-4" />
+              </svg></button>
+            <!-- Dropdown menu -->
+            <div id="dropdownNavbar"
+              class="z-10 hidden font-normal bg-white divide-y divide-gray-100 rounded-lg shadow-sm w-44 dark:bg-gray-700 dark:divide-gray-600">
+              <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownLargeButton">
+                <li>
+                  <a href="#"
+                    class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dashboard</a>
+                </li>
+                <li aria-labelledby="dropdownNavbarLink">
+                  <button id="doubleDropdownButton" data-dropdown-toggle="doubleDropdown"
+                    data-dropdown-placement="right-start" type="button"
+                    class="flex items-center justify-between w-full px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dropdown<svg
+                      class="w-2.5 h-2.5 ms-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                      viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="m1 1 4 4 4-4" />
+                    </svg></button>
+                  <div id="doubleDropdown"
+                    class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow-sm w-44 dark:bg-gray-700">
+                    <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="doubleDropdownButton">
+                      <li>
+                        <a href="#"
+                          class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Overview</a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">My
+                          downloads</a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Billing</a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Rewards</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#"
+                    class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Earnings</a>
+                </li>
+              </ul>
+              <div class="py-1">
+                <a href="#"
+                  class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Sign
+                  out</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Services</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Pricing</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  <!-- </nav> -->
+
+
+  <!-- Search Overlay -->
+  <div id="search-overlay" class="fixed top-0 left-0 w-full h-full bg-black/50 z-50 hidden backdrop-blur-sm">
+    <div class="absolute top-24 left-1/2 transform -translate-x-1/2 w-full max-w-2xl px-4">
+      <div class="flex items-center bg-white rounded-full shadow-2xl px-6 py-4 border-2 border-blue-200">
+        <input type="text" id="search-input"
+          class="flex-grow px-3 py-2 bg-transparent focus:outline-none text-gray-800 placeholder-gray-500 text-lg"
+          placeholder="Search something..." />
+        <button id="close-search" class="text-gray-500 hover:text-red-500 ml-4">
+          <i class="fas fa-times text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative h-[80vh] overflow-hidden">
+      <!-- Swiper Slider -->
+      <div class="swiper mySwiper h-full w-full">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" data-title="Welcome to Our Institute"
+            data-description="Discover the legacy of excellence in foreign service training and international relations.">
+            <img src="https://ssifs.mea.gov.in/public/uploads/slider/1755579693.jpg" alt="Slide 1"
+              class="w-full h-full object-cover" />
+          </div>
+          <div class="swiper-slide" data-title="Global Partnerships"
+            data-description="Building international cooperation and diplomatic relationships across the globe.">
+            <img src="https://www.slhcindia.org/images/News/2024/August/03-08/3-8-2024-1.jpg" alt="Slide 2"
+              class="w-full h-full object-cover" />
+          </div>
+          <div class="swiper-slide" data-title="Leadership Development"
+            data-description="Nurturing future leaders in diplomacy and international affairs.">
+            <img src="https://overseas.mofa.go.kr/upload/se2/35b0bc51-b2e9-42b0-ae4a-8b9b4bdc5bd6.JPG" alt="Slide 3"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Gradient Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-transparent to-black/70 z-10"></div>
+
+      <!-- Center Content -->
+      <div class="absolute inset-0 z-20 flex items-center justify-center">
+        <div class="text-center w-full max-w-5xl mx-auto px-6 lg:px-8">
+          <div class="space-y-8 lg:space-y-12">
+            <h1 id="slide-title"
+              class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black text-white leading-tight drop-shadow-2xl tracking-tight">
+              Welcome to Our Institute
+            </h1>
+            <p id="slide-description"
+              class="text-lg sm:text-xl md:text-2xl lg:text-3xl text-white/95 drop-shadow-lg leading-relaxed max-w-4xl mx-auto font-light">
+              Discover the legacy of excellence in foreign service training and international relations.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thumbnails (Responsive Size) -->
+      <div
+        class="flex absolute bottom-8 left-1/2 -translate-x-1/2 z-30 space-x-3 sm:space-x-4 md:space-x-6 bg-white/20 backdrop-blur-md p-3 sm:p-4 rounded-2xl border border-white/30">
+        <img src="https://ssifs.mea.gov.in/public/uploads/slider/1755579693.jpg"
+          class="thumb w-8 h-8 sm:w-10 sm:h-10 md:w-14 md:h-14 lg:w-20 lg:h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-white transition-all duration-300 hover:scale-110"
+          data-index="0" />
+        <img src="https://www.slhcindia.org/images/News/2024/August/03-08/3-8-2024-1.jpg"
+          class="thumb w-8 h-8 sm:w-10 sm:h-10 md:w-14 md:h-14 lg:w-20 lg:h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-white transition-all duration-300 hover:scale-110"
+          data-index="1" />
+        <img src="https://overseas.mofa.go.kr/upload/se2/35b0bc51-b2e9-42b0-ae4a-8b9b4bdc5bd6.JPG"
+          class="thumb w-8 h-8 sm:w-10 sm:h-10 md:w-14 md:h-14 lg:w-20 lg:h-20 object-cover rounded-lg cursor-pointer border-2 border-transparent hover:border-white transition-all duration-300 hover:scale-110"
+          data-index="2" />
+      </div>
+    </section>
+
+
+    <!-- Content Section -->
+    <section class="bg-white py-20">
+      <div class="max-w-6xl mx-auto px-4">
+        <article class="prose prose-lg max-w-none">
+          <h1 class="text-4xl font-bold bg-white mb-8 text-center">About Our Institute</h1>
+
+          <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <div>
+              <h2 class="text-2xl font-semibold text-blue-900 mb-4">Our Mission</h2>
+              <p class="text-gray-600 mb-6">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis facere
+                accusantium sit totam possimus quam ut enim! Odio consectetur ex ducimus porro assumenda, obcaecati
+                optio nisi explicabo quaerat.</p>
+
+              <h2 class="text-2xl font-semibold text-blue-900 mb-4">Training Programs</h2>
+              <p class="text-gray-600">Minima magni dolores, corporis repudiandae quos quas necessitatibus fuga dolorem?
+                Esse, quae vitae autem cum modi quam eum explicabo quas sit iste, quis accusamus.</p>
+            </div>
+
+            <div>
+              <h2 class="text-2xl font-semibold text-blue-900 mb-4">Global Partnerships</h2>
+              <p class="text-gray-600 mb-6">Sapiente impedit ipsum doloremque enim eos quam facere porro ea harum
+                deleniti itaque veniam natus sit assumenda! Odit unde possimus accusamus perferendis provident.</p>
+
+              <h2 class="text-2xl font-semibold text-blue-900 mb-4">Future Initiatives</h2>
+              <p class="text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-8 rounded-2xl">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Our Achievements</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                <div class="text-4xl font-bold text-blue-600 mb-2">500+</div>
+                <div class="text-gray-600">Training Programs</div>
+              </div>
+              <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                <div class="text-4xl font-bold text-blue-600 mb-2">50+</div>
+                <div class="text-gray-600">Countries Reached</div>
+              </div>
+              <div class="text-center p-6 bg-white rounded-xl shadow-sm">
+                <div class="text-4xl font-bold text-blue-600 mb-2">10K+</div>
+                <div class="text-gray-600">Students Trained</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Marquee Container -->
+    <div id="marquee" class="relative w-full overflow-hidden py-6">
+      <div class="flex gap-x-4 whitespace-nowrap">
+        <!-- Images (duplicated for seamless loop) -->
+        <img src="https://picsum.photos/800/400?random=2"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=2"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=3"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=4"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=5"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=1"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=2"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=3"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=4"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=5"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+
+        <!-- Images (duplicated for seamless loop) -->
+        <img src="https://picsum.photos/800/400?random=1"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=2"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=3"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=4"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=5"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=1"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=2"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=3"
+          class="marquee-img w-[30rem] h-40  object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=4"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+        <img src="https://picsum.photos/800/400?random=5"
+          class="marquee-img w-[30rem] h-40 object-cover grayscale transition-all duration-300" />
+      </div>
+
+    </div>
+
+
+    <!-- ===================================================================================== video crousel  -->
+    <section class="w-full bg-white py-10">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-4xl font-semibold mb-6 text-center hover:text-blue-900">Featured Videos</h2>
+
+        <div class="flex overflow-x-auto gap-6 scroll-smooth snap-x snap-mandatory no-scrollbar">
+          <!-- Video Card -->
+          <div
+            class="relative min-w-[90%] sm:min-w-[45%] lg:min-w-[30%] aspect-video bg-black rounded-2xl overflow-hidden group snap-start">
+            <video preload="metadata"
+              poster="https://ssifs.mea.gov.in/public/uploads/promotion_banner/video_img_one.jpeg"
+              class="w-full h-full object-cover" controlslist="nodownload" oncontextmenu="return false;">
+              <source src="https://ssifs.mea.gov.in/public/uploads/promotion_banner/video_one.mp4" type="video/mp4" />
+            </video>
+            <button
+              class="play-btn absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/40 transition">
+              <i class="fa-solid fa-play text-white text-4xl"></i>
+            </button>
+          </div>
+
+          <div
+            class="relative min-w-[90%] sm:min-w-[45%] lg:min-w-[30%] aspect-video bg-black rounded-2xl overflow-hidden group snap-start">
+            <video class="w-full h-full object-cover"
+              src="https://cdn.pixabay.com/vimeo/505397229/sunset-68060.mp4?width=1280&hash=2f615eaf357ed858b0d82c7b1dc1544b030d03a1"></video>
+            <button
+              class="play-btn absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/40 transition">
+              <i class="fa-solid fa-play text-white text-4xl"></i>
+            </button>
+          </div>
+
+          <div
+            class="relative min-w-[90%] sm:min-w-[45%] lg:min-w-[30%] aspect-video bg-black rounded-2xl overflow-hidden group snap-start">
+            <video class="w-full h-full object-cover"
+              src="https://cdn.pixabay.com/vimeo/324330528/forest-19916.mp4?width=1280&hash=bbb2b2b5dcfa24dca17b0677a017776d733bb48d"></video>
+            <button
+              class="play-btn absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/40 transition">
+              <i class="fa-solid fa-play text-white text-4xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- ================================================About Section  -->
+    <aside class="bg-gray-50 py-12">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
+          <div class="flex items-center border-b-2 border-blue-500 pb-2 mb-4">
+            <h2 class="text-2xl font-semibold text-blue-700">News & Events</h2>
+          </div>
+
+          <div class="space-y-5">
+            <!-- News Item -->
+            <div
+              class="border-b border-dashed border-gray-200 pb-4 flex items-start gap-3 hover:bg-blue-50 rounded-lg p-2 transition">
+              <div class="text-orange-500 text-2xl"><i class="fa-solid fa-calendar-days"></i></div>
+              <div>
+                <a href="#" class="text-gray-800 font-medium hover:text-blue-700 transition">
+                  Activities at SSIFS in October 2025
+                  <i class="fa-regular fa-file-pdf text-red-500 ml-1"></i>
+                </a>
+                <p class="text-sm text-orange-500 mt-1">October 31, 2025</p>
+              </div>
+            </div>
+
+            <div
+              class="border-b border-dashed border-gray-200 pb-4 flex items-start gap-3 hover:bg-blue-50 rounded-lg p-2 transition">
+              <div class="text-orange-500 text-2xl"><i class="fa-solid fa-calendar-days"></i></div>
+              <div>
+                <a href="#" class="text-gray-800 font-medium hover:text-blue-700 transition">
+                  Visiting Faculty and Partner Institutions of SSIFS
+                  <i class="fa-regular fa-file-pdf text-red-500 ml-1"></i>
+                </a>
+                <p class="text-sm text-orange-500 mt-1">October 16, 2025</p>
+              </div>
+            </div>
+
+            <div
+              class="border-b border-dashed border-gray-200 pb-4 flex items-start gap-3 hover:bg-blue-50 rounded-lg p-2 transition">
+              <div class="text-orange-500 text-2xl"><i class="fa-solid fa-calendar-days"></i></div>
+              <div>
+                <a href="#" class="text-gray-800 font-medium hover:text-blue-700 transition">
+                  Activities at SSIFS in September 2025
+                  <i class="fa-regular fa-file-pdf text-red-500 ml-1"></i>
+                </a>
+                <p class="text-sm text-orange-500 mt-1">September 29, 2025</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 text-right">
+            <a href="#"
+              class="inline-flex items-center gap-2 bg-blue-900 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-800 transition">
+              <span>Read More</span>
+              <i class="fa-solid fa-arrow-right text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- ✅ Right Column -->
+        <div class="lg:col-span-1 space-y-8">
+
+          <!-- Profile Card -->
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+            <div class="flex flex-col items-center p-6">
+              <div class="relative">
+                <div
+                  class="w-40 h-40 rounded-xl overflow-hidden border-4 border-blue-700 shadow-md hover:scale-105 transition-transform">
+                  <img src="https://ssifs.mea.gov.in/public/uploads/profile/1733716629.jpg" alt="Dean"
+                    class="object-contain w-full h-full">
+                </div>
+              </div>
+              <h3 class="mt-4 text-xl font-semibold text-gray-800 text-center">
+                Amb. Raj Kumar Srivastava
+              </h3>
+              <p class="text-gray-500 text-sm text-center">Dean, SSIFS</p>
+              <a href="#" class="mt-3 inline-flex items-center gap-2 text-blue-600 font-medium hover:underline">
+                <i class="fa-regular fa-user"></i> Profile
+              </a>
+            </div>
+          </div>
+
+          <!-- Important Links -->
+          <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
+            <h3 class="text-xl font-semibold text-blue-800 mb-4 border-b border-blue-200 pb-2">Important Links</h3>
+            <ul class="space-y-3 text-blue-900 font-medium">
+              <li class="flex items-center gap-2 hover:text-blue-600 transition">
+                <i class="fa-solid fa-angles-right text-blue-500"></i> <a href="#">LMS Login</a>
+              </li>
+              <li class="flex items-center gap-2 hover:text-blue-600 transition">
+                <i class="fa-solid fa-angles-right text-blue-500"></i> <a href="#">SSIFS Alumni Portal</a>
+              </li>
+              <li class="flex items-center gap-2 hover:text-blue-600 transition">
+                <i class="fa-solid fa-angles-right text-blue-500"></i> <a href="#">Useful Links</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+  <footer class="bg-[#162F6A] text-white py-10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- 🔹 Column 1: About -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">About Us</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">
+          We are committed to providing world-class education and fostering global cooperation.
+          Our mission is to create future leaders through knowledge and innovation.
+        </p>
+      </div>
+
+      <!-- 🔹 Column 2: Quick Links -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-300 transition">Home</a></li>
+          <li><a href="#" class="hover:text-blue-300 transition">About</a></li>
+          <li><a href="#" class="hover:text-blue-300 transition">Courses</a></li>
+          <li><a href="#" class="hover:text-blue-300 transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- 🔹 Column 3: Contact -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Contact</h3>
+        <ul class="space-y-2 text-sm">
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-location-dot text-blue-300"></i>
+            <span>123 Global Street, New Delhi, India</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-phone text-blue-300"></i>
+            <span>+91 98765 43210</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-envelope text-blue-300"></i>
+            <span>info@ssifs.edu</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- 🔹 Divider -->
+    <div class="border-t border-blue-800 mt-10 pt-6 text-center text-sm text-gray-400">
+      © 2025 SSIFS. All Rights Reserved.
+    </div>
+  </footer>
+
+
+  <div id="custom-cursor">
+    <div class="cursor-core"></div>
+    <div class="cursor-ring"></div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* --- Animation setup --- */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+  will-change: transform;
+}
+
+/* --- Hover par pause --- */
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* --- Images default grayscale --- */
+.marquee-img {
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+/* --- Sirf hovered image colorful --- */
+.marquee-img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}

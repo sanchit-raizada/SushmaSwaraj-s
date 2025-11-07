@@ -1,0 +1,79 @@
+@use '../tokens/custom_colors' as c;
+@use '../utils/mixin' as m;
+
+
+header {
+    @apply fixed top-0 w-full z-20 transition-all duration-300 bg-white shadow-md h-24;
+    .primary-nav {
+        @apply h-full;
+
+        & nav {
+            @apply px-4 h-full flex items-center justify-between;
+
+            #social_media {
+                @apply flex items-center space-x-6;
+
+                & #social_icons {
+                    @apply text-2xl;
+
+                    @include m.responsive('desktop') {
+                        display: none;
+                    }
+                };
+
+                & #social_media_mobile {
+                    @apply hidden items-center relative;
+
+                    @include m.responsive('desktop') {
+                        display: flex;
+                    }
+
+                    & #social-dropdown {
+                        position: absolute;
+                        top: 13px;
+                        right: 37px;
+                        z-index: 50;
+                        display: hidden;
+                    }
+                }
+            }
+
+
+        }
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+#header {
+    transition: all 0.3s ease-in-out;
+
+    .secondary-nav {
+        transition: all 0.3s ease-in-out;
+    }
+}
+
+#header {
+    z-index: 1000;
+}

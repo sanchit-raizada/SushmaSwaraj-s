@@ -1,0 +1,96 @@
+  <!-- <header id="header"> -->
+
+  <!-- Primary Navigation -->
+  <div class="primary-nav">
+    <nav>
+      <!-- Logo and Social -->
+      <div class="">
+        <img src="https://ssifs.mea.gov.in/public/assets/images/logo0013.gif" alt="sushma swaraj institute logo"
+          class="h-full image_logo">
+      </div>
+
+      <!-- Utility Controls -->
+      <div id="social_media">
+        <div id="social_icons">
+          <a href="#" aria-label="Facebook" class="text-gray-600 hover:text-blue-600">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" aria-label="Twitter" class="text-gray-600 hover:text-blue-400">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+          <a href="#" aria-label="Instagram" class="text-gray-600 hover:text-pink-600">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="YouTube" class="text-gray-600 hover:text-red-600">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+
+
+        <!-- Social Media Toggle - Mobile (Visible only on small screens) -->
+        <div id="social_media_mobile">
+          <!-- Toggle Button -->
+          <button id="social-toggle" class="text-gray-600 hover:text-blue-600 p-2">
+            <i class="fa-solid fa-share-nodes text-xl"></i>
+          </button>
+
+
+          <!-- Social Media Dropdown - Hidden by default -->
+          <div id="social-dropdown" class="hidden">
+            <div class="flex space-x-4">
+              <a href="#" aria-label="Facebook" class="text-gray-600 hover:text-blue-600 text-xl">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="#" aria-label="Twitter" class="text-gray-600 hover:text-blue-400 text-xl">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a href="#" aria-label="Instagram" class="text-gray-600 hover:text-pink-600 text-xl">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="YouTube" class="text-gray-600 hover:text-red-600 text-xl">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <button class="searchButton text-gray-600 hover:text-blue-600 text-2xl border rounded-full p-2">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div class="hidden lg:flex  items-center space-x-2">
+          <button class="text-sm text-gray-600 hover:text-blue-600">A<sup>+</sup></button>
+          <button class="text-sm text-gray-600 hover:text-blue-600">A<sup>-</sup></button>
+        </div>
+
+        <select
+          class="hidden lg:block text-sm py-1 px-2 text-gray-700 bg-white border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-blue-400">
+          <option selected disabled>Language</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+
+
+
+  <!-- Secondary Navigation -->
+  <nav class="secondary-nav bg-blue-900  text-white transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center h-14">
+        <!-- Desktop Menu -->
+        <ul id="nav-items" class="hidden xl:flex space-x-6 font-medium"></ul>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="xl:hidden text-2xl text-white">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-blue-800"></div>
+  </nav>
+  <!-- </header> -->
